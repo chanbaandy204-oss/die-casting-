@@ -1,0 +1,32 @@
+{
+    "name": "金属压铸工艺互动实训台",
+    "short_name": "压铸实训台",
+    "description": "6 步压铸成型工艺交互式仿真教学工具",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "landscape",
+    "background_color": "#e9ecef",
+    "theme_color": "#0ea5e9",
+    "lang": "zh-CN",
+    "icons": [
+      {
+        "src": "icons/icon.svg",
+        "sizes": "any",
+        "type": "image/svg+xml",
+        "purpose": "any"
+      },
+      {
+        "src": "icons/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any maskable"
+      },
+      {
+        "src": "icons/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any maskable"
+      }
+    ]
+  }
